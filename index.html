@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart IT Career Advisor</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Smart IT Career Advisor</h1>
+
+<h2 style="text-align:center;margin-top:15px;">
+Discover Your IT Career Path
+</h2>
+
+<p class="subtitle">
+Take the quiz or choose a field to receive a personalized IT roadmap.
+</p>
+
+<!-- زر الكويز -->
+<button onclick="startQuiz()">
+🎯 Start Career Assessment
+</button>
+
+<!-- مكان ظهور الكويز -->
+<div id="progress-container"></div>
+
+<div id="quiz" class="quiz-box"></div>
+
+<hr style="margin:25px 0;">
+
+<h2>Select IT Field</h2>
+
+<!-- مخفي ويستخدمه JavaScript -->
+<select id="field" style="display:none;">
+<option value="Cybersecurity">Cybersecurity</option>
+<option value="Networking">Networking</option>
+<option value="Programming">Programming</option>
+<option value="IT Support">IT Support</option>
+</select>
+
+<!-- بطاقات المجالات -->
+<div class="career-cards">
+
+<div class="career-card" onclick="selectField('Cybersecurity')">
+<div class="icon">🔐</div>
+<h3>Cybersecurity</h3>
+<p>Protect systems, networks, and data.</p>
+</div>
+
+<div class="career-card" onclick="selectField('Networking')">
+<div class="icon">🌐</div>
+<h3>Networking</h3>
+<p>Build and manage network infrastructure.</p>
+</div>
+
+<div class="career-card" onclick="selectField('Programming')">
+<div class="icon">💻</div>
+<h3>Programming</h3>
+<p>Create software and web applications.</p>
+</div>
+
+<div class="career-card" onclick="selectField('IT Support')">
+<div class="icon">🖥️</div>
+<h3>IT Support</h3>
+<p>Support users and troubleshoot issues.</p>
+</div>
+
+</div>
+
+
+<div id="result"></div>
+
+<div class="footer">
+Developed by Turki
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
